@@ -1,0 +1,123 @@
+# ============================================================
+# Smart Vehicle Monitoring System - .gitignore
+# ============================================================
+
+# ----------------------------
+# Python cache / build files
+# ----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.ipynb_checkpoints/
+
+# ----------------------------
+# Virtual environments
+# ----------------------------
+vehicle-monitor/
+venv/
+.venv/
+env/
+ENV/
+
+# ----------------------------
+# macOS / editor files
+# ----------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+.vscode/
+.idea/
+
+# ----------------------------
+# Environment / secrets
+# ----------------------------
+.env
+.env.*
+!.env.example
+
+# ----------------------------
+# Trained model weights
+# Do not push large trained models to GitHub.
+# ----------------------------
+models/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+
+# Keep optional documentation inside models/ if you create it
+!models/README.md
+!models/.gitkeep
+
+# ----------------------------
+# Ultralytics / YOLO training outputs
+# ----------------------------
+runs/
+wandb/
+yolo*.pt
+
+# ----------------------------
+# Datasets and videos
+# Usually too large for GitHub.
+# ----------------------------
+data/input/
+data/license_plate_raw/
+data/license_plate/
+data/synthetic_plates/
+data/pseudo_plates/
+data/Indian_LPR/
+data/test_images/
+
+# Keep folder structure if you add .gitkeep files
+!data/.gitkeep
+!data/input/.gitkeep
+!data/test_images/.gitkeep
+
+# ----------------------------
+# Output files
+# ----------------------------
+outputs/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.jpg
+*.jpeg
+*.png
+*.csv
+
+# Allow sample docs or placeholder files if needed
+!outputs/.gitkeep
+
+# ----------------------------
+# Logs
+# ----------------------------
+*.log
+logs/
+
+# ----------------------------
+# Large archives
+# ----------------------------
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# ----------------------------
+# Jupyter notebooks checkpoints
+# ----------------------------
+.ipynb_checkpoints/
+
+# ----------------------------
+# Temporary files
+# ----------------------------
+tmp/
+temp/
+*.tmp
